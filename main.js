@@ -1,4 +1,4 @@
-//const apiKey=""
+//const apiKey="your api keyy"
 //https://www.weatherapi.com/
 //base api  http://api.weatherapi.com/v1
 const button = document.querySelector("#searchBtn");
